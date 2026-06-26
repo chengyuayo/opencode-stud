@@ -1,0 +1,35 @@
+# 依賴目錄
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 環境變數
+.env
+.env.local
+.env.*.local
+
+# 建構產物
+dist/
+build/
+*.egg-info/
+
+# 編輯器設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# 日誌
+*.log
+npm-debug.log*
+
+# 個人設定
+*.private.md
+*.secret.md
